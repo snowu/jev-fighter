@@ -23,7 +23,7 @@ try { settings = { ...DEFAULTS, ...JSON.parse(localStorage.getItem("jevfighter.s
 const save = () => { try { localStorage.setItem("jevfighter.settings", JSON.stringify(settings)); } catch {} };
 
 // Brain API: same origin when served by `npm start`; the Cloudflare Worker proxy on GitHub Pages.
-const API = location.hostname.endsWith("github.io") ? "https://jev-fighter-brain.zancato-t.workers.dev" : "";
+const API = location.hostname.endsWith("github.io") ? "https://jev-fighter-brain.snowu.workers.dev" : "";
 let jevAvailable = false;
 let hasServer = false; // false on static hosting (GitHub Pages): no /api proxy, so no Jev
 const roster = Object.values(ROSTER).map((c) => [c.id, c.name, c.title]);
